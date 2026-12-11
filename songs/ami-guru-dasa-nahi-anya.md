@@ -3,6 +3,7 @@ first_line: амі ґуру-даса нахі анья
 translation: auto
 version: draft-v8
 translator: nazar
+lastmod: 2026-02-17
 ---
 
 # Сварӯподбодгана

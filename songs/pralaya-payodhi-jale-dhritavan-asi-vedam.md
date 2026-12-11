@@ -4,6 +4,7 @@ translation: auto
 first_line: пралая-пайодгі-джале дгритава̄н асі ведам
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-01
 ---
 
 # Шрī Дашявата̄р-стотрам

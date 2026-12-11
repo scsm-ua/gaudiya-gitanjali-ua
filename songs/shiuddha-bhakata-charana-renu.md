@@ -4,6 +4,7 @@ translation: auto
 first_line: шюддга-бгаката-чарана-рену
 version: draft-v8
 translator: Alokananda Devi Dasi
+lastmod: 2026-05-24
 ---
 
 # Шюддга-бгаката

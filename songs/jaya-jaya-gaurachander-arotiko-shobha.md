@@ -3,6 +3,7 @@ page: 64
 first_line: (кіба) джая джая ґаура̄ча̄ндер а̄ротіко шобга̄
 translator: Alokananda Devi Dasi
 version: draft0
+lastmod: 2026-02-08
 ---
 
 # Шрī Ґаура-а̄раті

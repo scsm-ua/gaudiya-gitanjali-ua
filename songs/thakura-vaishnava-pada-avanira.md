@@ -4,6 +4,7 @@ translation: auto
 first_line: тха̄кура-вайшнава-пада, аванīра
 translator: Alokananda Devi Dasi
 version: draft-v8
+lastmod: 2026-09-26
 ---
 
 # Тха̄кура-вайшнава-пада

@@ -5,6 +5,7 @@ first_line: наґара бграмія а̄ма̄ра ґаура ело гор�
 no-author: 1
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-08
 ---
 
 # Після парікрами

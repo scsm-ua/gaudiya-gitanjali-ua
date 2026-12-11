@@ -3,6 +3,7 @@ page: 146
 first_line: бгаджаху ре мана шрī-нанда-нандана
 translator: Alokananda Devi Dasi
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # Бгаджаху Ре Мана

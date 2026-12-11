@@ -4,6 +4,7 @@ translation: auto
 first_line: (охе) вайшнава тха̄кура, даяра са̄ґара
 version: draft-v8
 translator: nazar
+lastmod: 2026-11-01
 ---
 
 # Шрī Вайшнава-махіма̄-ґīті

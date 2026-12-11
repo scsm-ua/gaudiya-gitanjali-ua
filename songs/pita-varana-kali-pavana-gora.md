@@ -8,6 +8,7 @@ translator: Alokananda Devi Dasi
 alt_first_lines:
   - Шрī Шікша̄штакам – Пісня 1
   - чето-дарпана-ма̄рджанам
+lastmod: 2026-11-18
 ---
 
 # Шрī Шікша̄штакам

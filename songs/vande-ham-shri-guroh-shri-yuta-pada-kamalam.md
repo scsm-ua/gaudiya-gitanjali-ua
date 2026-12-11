@@ -5,6 +5,7 @@ first_line: ванде ’хам шрī-ґурох шрī-юта-пада-кам
 author: Шрīла Кришнада̄с Кавіра̄дж Ґосва̄мī
 version: draft-v8
 translator: nazar
+lastmod: 2026-09-25
 ---
 
 # Вандана̄

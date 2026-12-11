@@ -5,6 +5,7 @@ first_line: ва̄ньчха̄-калпатарубгʼяс’ ча
 author: Шрīла Рӯпа Ґосва̄мī
 version: draft-v8
 translator: nazar
+lastmod: 2026-09-25
 ---
 
 # Ва̄ньчха̄-калпатарубгʼяс’ ча

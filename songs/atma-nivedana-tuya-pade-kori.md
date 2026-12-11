@@ -4,6 +4,7 @@ translation: auto
 first_line: а̄тма-ніведана, туя паде корі
 version: draft-v8
 translator: nazar
+lastmod: 2026-02-14
 ---
 
 # А̄тма-ніведана

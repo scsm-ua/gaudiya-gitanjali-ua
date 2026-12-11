@@ -4,6 +4,7 @@ translation: auto
 first_line: шрī-сіддга̄нта-сарасватīті відіто
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-08
 ---
 
 # Бгаґава̄н Шрīла Бгактісіддга̄нта Сарасватī Тха̄кур

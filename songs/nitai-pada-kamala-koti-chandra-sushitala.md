@@ -4,6 +4,7 @@ translation: auto
 first_line: ніта̄і-пада-камала, котī-чандра-сушітала
 version: draft-v8
 translator: nazar
+lastmod: 2026-02-14
 ---
 
 # Манах-Шікша̄

@@ -8,6 +8,7 @@ translator: Alokananda Devi Dasi
 alt_first_lines:
   - Шрī Шікша̄штакам – Пісня 3
   - трина̄д апі сунīчена тарор іва сахішнуна̄
+lastmod: 2026-11-18
 ---
 
 # Шрī Шікша̄штакам
