@@ -4,6 +4,7 @@ translation: auto
 first_line: ‘даял ніта̄і чайтанья’ бо’ле на̄ч ре
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-14
 ---
 
 # Даял Ніта̄і Чайтанья

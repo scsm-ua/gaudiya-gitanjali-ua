@@ -4,6 +4,7 @@ translation: auto
 first_line: джая ‘ґуру-маха̄ра̄джа’ джаті-ра̄джешвара
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-08
 ---
 
 # Шрī Ґуру А̄раті-стуті

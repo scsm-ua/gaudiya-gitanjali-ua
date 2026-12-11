@@ -4,6 +4,7 @@ translation: auto
 first_line: сарвасва тома̄ра, чаране санпія
 translator: Alokananda Devi Dasi
 version: draft-v8
+lastmod: 2026-10-28
 ---
 
 # Сарвасва тома̄ра

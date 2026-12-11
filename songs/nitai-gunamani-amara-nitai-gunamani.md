@@ -4,6 +4,7 @@ translation: auto
 first_line: ніта̄і ґунамані а̄ма̄ра ніта̄і ґунамані
 translator: Alokananda Devi Dasi
 version: draft-v8
+lastmod: 2026-09-26
 ---
 
 # Ніта̄і ґунамані а̄ма̄ра

@@ -2,6 +2,7 @@
 page: 171
 translation: 'no'
 first_line: ґопīна̄тх, а̄ма̄ра упа̄я на̄і
+lastmod: 2026-01-01
 ---
 
 # Ніведана

@@ -3,6 +3,7 @@ page: 154
 first_line: емона дурматі, самса̄ра бгіторе
 translator: nazar
 version: draft0
+lastmod: 2026-02-08
 ---
 
 # Дайньятміка̄

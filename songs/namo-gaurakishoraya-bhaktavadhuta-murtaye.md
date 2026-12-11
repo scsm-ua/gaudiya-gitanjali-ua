@@ -4,6 +4,7 @@ translation: auto
 first_line: намо ґауракішора̄я бгакта̄вадгӯта мӯртає
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-08
 ---
 
 # Шрīла Ґаура Кішора Да̄с Ба̄ба̄джī Маха̄ра̄дж

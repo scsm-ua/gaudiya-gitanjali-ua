@@ -4,6 +4,7 @@ translation: auto
 first_line: ма̄наса, дехо, ґехо, джо кічӯ мора
 translator: Alokananda Devi Dasi
 version: draft-v8
+lastmod: 2026-09-26
 ---
 
 # Ма̄наса Дехо Ґехо

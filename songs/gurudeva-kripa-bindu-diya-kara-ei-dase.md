@@ -3,6 +3,7 @@ page: 68
 first_line: ґурудева! крипа̄-бінду дія, кара’ еі да̄се
 translator: Krishna Chaitanya Das
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # Ґурудева

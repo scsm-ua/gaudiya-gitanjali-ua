@@ -4,6 +4,7 @@ translation: auto
 first_line: кі-рӯпе па̄ібо сева̄ муі дура̄ча̄ра
 version: draft-v8
 translator: Alokananda Devi Dasi
+lastmod: 2026-05-24
 ---
 
 # Кі-рӯпе па̄ібо сева̄
