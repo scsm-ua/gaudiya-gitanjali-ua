@@ -2,6 +2,7 @@
 page: 286
 translation: 'no'
 first_line: намах ом вішнупа̄дая кришна
+lastmod: 2026-01-01
 ---
 
 # Прана̄м Мантра

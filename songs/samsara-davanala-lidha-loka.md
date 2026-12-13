@@ -3,6 +3,7 @@ page: 48
 first_line: самса̄ра-да̄ва̄нала-лīдга-лока
 translator: nazar
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # Шрī Шрī Ґурва̄штака

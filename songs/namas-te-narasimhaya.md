@@ -5,6 +5,7 @@ first_line: намас те нарасімга̄я
 author: Шрīла Джаядева Ґосва̄мī
 version: draft-v8
 translator: nazar
+lastmod: 2026-02-21
 ---
 
 # Шрī Нрисімга Прана̄м

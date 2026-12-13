@@ -3,6 +3,7 @@ page: 238
 first_line: шрī харі-ва̄саре харі-кīртана-відга̄на
 translator: Alokananda Devi Dasi
 version: draft2
+lastmod: 2026-02-08
 ---
 
 # Шрī Харі-ва̄сара-ґīті

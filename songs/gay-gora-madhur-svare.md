@@ -3,6 +3,7 @@ page: 122
 first_line: ґа̄й ґора̄ мадгур сваре
 translator: nazar
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # Шрī На̄ма

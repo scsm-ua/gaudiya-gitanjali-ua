@@ -6,6 +6,7 @@ version: draft-v8
 translator:
   - Tulasi Devi Dasi
   - nazar
+lastmod: 2026-03-14
 ---
 
 # Шрī Шрī Ґіріра̄дж-Ґовардган А̄раті

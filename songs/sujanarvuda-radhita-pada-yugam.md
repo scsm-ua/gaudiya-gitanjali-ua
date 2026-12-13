@@ -3,6 +3,7 @@ page: 78
 first_line: суджана̄рвуда-ра̄дгіта-па̄да-юґам
 translator: Alokananda Devi Dasi
 version: draft1
+lastmod: 2026-09-25
 ---
 
 # Шрī Шрī Прабгупа̄да-падма

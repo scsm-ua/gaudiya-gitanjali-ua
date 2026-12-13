@@ -4,6 +4,7 @@ translation: auto
 first_line: охе харіна̄м, тава махіма̄ апа̄ра
 version: draft-v8
 translator: nazar
+lastmod: 2026-02-21
 ---
 
 # Шрī На̄ма̄штакам 7

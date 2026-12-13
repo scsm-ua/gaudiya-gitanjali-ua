@@ -4,6 +4,7 @@ translation: auto
 first_line: парама каруна, паху дӯі джана
 translator: Alokananda Devi Dasi
 version: draft-v8
+lastmod: 2026-09-26
 ---
 
 # Шрī Шрī Ґаура-Нітьянандер Дая

@@ -2,6 +2,7 @@
 page: 156
 translation: 'no'
 first_line: бгулія тома̄ре, самса̄ре а̄сія
+lastmod: 2026-01-01
 ---
 
 # Дайнья

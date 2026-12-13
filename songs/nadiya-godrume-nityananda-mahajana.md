@@ -3,6 +3,7 @@ page: 110
 first_line: надīя-ґодруме нітьянанда маха̄джана
 translator: Surya Das
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # А̄ґʼя-Тахал

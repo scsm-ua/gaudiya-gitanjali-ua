@@ -3,6 +3,7 @@ page: 114
 first_line: акродга парама̄нанда
 translator: nazar
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # Акродга парама̄нанда

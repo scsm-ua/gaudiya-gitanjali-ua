@@ -4,6 +4,7 @@ no-author: 1
 first_line: шрī-кришна-чайтанья прабгу нітьянанда
 translator: Alokananda Devi Dasi
 version: draft0
+lastmod: 2026-02-08
 ---
 
 # Паньча-таттва мантра

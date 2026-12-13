@@ -5,6 +5,7 @@ first_line: вринда̄яй туласī-девʼяй
 no-author: 1
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-14
 ---
 
 # Вринда̄яй туласī-девʼяй

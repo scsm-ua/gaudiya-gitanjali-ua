@@ -4,6 +4,7 @@ translation: auto
 first_line: шрī-рӯпа-маньджарī-пада, сеі мора сампада
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-01
 ---
 
 # Шрī-Рӯпа-Маньджарī-пада

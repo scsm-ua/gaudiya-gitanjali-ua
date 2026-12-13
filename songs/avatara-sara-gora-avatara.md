@@ -3,9 +3,10 @@ page: 121
 first_line: авата̄ра са̄ра ґора̄ авата̄ра
 translator: nazar
 version: draft1
+lastmod: 2026-12-13
 ---
 
-# Авата̄ра Са̄ра
+# Авата̄ра Са̄ра Test
 
 ### Шрīла Лочан Да̄с Тха̄кур
 

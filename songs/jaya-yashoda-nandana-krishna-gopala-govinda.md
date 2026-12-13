@@ -3,6 +3,7 @@ page: 210
 first_line: джая яшода̄-нандана кришна ґопа̄ла ґовінда
 version: draft2
 translator: nazar
+lastmod: 2026-03-01
 ---
 
 # Джая Яшода̄-Нандана Кришна

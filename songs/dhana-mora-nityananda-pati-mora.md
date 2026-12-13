@@ -2,6 +2,7 @@
 page: 112
 translation: 'no'
 first_line: дгана мора нітьянанда паті мора
+lastmod: 2026-01-01
 ---
 
 # Сва-Ніштха

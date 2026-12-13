@@ -4,6 +4,7 @@ translation: auto
 first_line: ке джабі ке джабі бга̄і бгава-сіндгу па̄ра
 translator: Alokananda Devi Dasi
 version: draft-v8
+lastmod: 2026-10-28
 ---
 
 # Ке джабі ке джабі

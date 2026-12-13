@@ -2,6 +2,7 @@
 page: 234
 translation: 'no'
 first_line: наґаре наґаре ґора̄ ґа̄й
+lastmod: 2026-01-01
 ---
 
 # Шрī Кришнера

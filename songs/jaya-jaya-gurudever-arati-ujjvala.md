@@ -3,6 +3,7 @@ page: 70
 first_line: джая джая ґурудевер а̄раті уджджвала
 translator: Krishna Chaitanya Das
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # Шрī Ґуру А̄раті
