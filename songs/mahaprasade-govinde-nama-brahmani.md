@@ -5,6 +5,7 @@ first_line: маха̄праса̄де ґовінде на̄ма брахман�
 no-author: 1
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-08
 ---
 
 # Маха̄праса̄да

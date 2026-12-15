@@ -3,6 +3,7 @@ page: 135
 first_line: дже а̄ніло према-дгана каруна̄ прачура
 translator: Alokananda Devi Dasi
 version: draft2
+lastmod: 2026-02-08
 ---
 
 # Віраха-ґīті

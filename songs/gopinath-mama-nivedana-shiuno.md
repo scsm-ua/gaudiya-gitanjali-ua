@@ -2,6 +2,7 @@
 page: 169
 translation: 'no'
 first_line: ґопīна̄тх, мама ніведана шюно
+lastmod: 2026-01-01
 ---
 
 # Ніведана

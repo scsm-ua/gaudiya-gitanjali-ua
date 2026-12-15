@@ -2,6 +2,7 @@
 page: 120
 translation: 'no'
 first_line: ґаура̄ паху на̄ бгаджія майну
+lastmod: 2026-01-01
 ---
 
 # Ґаура̄ Паху

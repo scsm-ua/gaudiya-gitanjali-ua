@@ -3,6 +3,7 @@ page: 69
 first_line: намо намах туласī маха̄ра̄нī
 translator: Tulasi Devi Dasi
 version: draft2
+lastmod: 2026-02-08
 ---
 
 # Шрī Туласī-парікрама̄-ґīті

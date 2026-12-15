@@ -4,6 +4,7 @@ translation: auto
 first_line: на̄рада муні, ба̄джа̄я вīна̄
 version: draft-v8
 translator: nazar
+lastmod: 2026-02-14
 ---
 
 # Шрī На̄ма̄штакам 8

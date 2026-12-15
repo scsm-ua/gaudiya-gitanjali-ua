@@ -3,6 +3,7 @@ page: 55
 first_line: харі харає намах кришна ядава̄я намах
 translator: nazar
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # На̄м-санкīртан

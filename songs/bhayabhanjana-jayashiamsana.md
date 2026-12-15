@@ -2,6 +2,7 @@
 page: 219
 translation: 'no'
 first_line: бгаябганьджана джаяшямсана
+lastmod: 2026-01-02
 ---
 
 # Шрī Даїта Да̄с

@@ -4,6 +4,7 @@ translation: auto
 first_line: джая ра̄дге, джая кришна, джая вринда̄ван
 version: draft-v8
 translator: Alokananda Devi Dasi
+lastmod: 2026-03-14
 ---
 
 # Шрī Враджа-дга̄ма-махіма̄мрита

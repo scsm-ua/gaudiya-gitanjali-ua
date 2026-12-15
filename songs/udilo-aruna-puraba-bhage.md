@@ -3,6 +3,7 @@ page: 42
 first_line: уділо аруна пӯраба-бга̄ґе
 translator: Tulasi Devi Dasi
 version: draft2
+lastmod: 2026-02-08
 ---
 
 # Арунодоя-кīртан

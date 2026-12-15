@@ -5,6 +5,7 @@ first_line: сакала вайшнава-паде мора намаска̄ра
 author: Шрīла Бгактівінод Тха̄кур
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-08
 ---
 
 # Молитви Вайшнавам

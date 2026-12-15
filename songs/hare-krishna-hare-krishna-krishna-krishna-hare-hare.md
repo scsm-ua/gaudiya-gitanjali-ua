@@ -4,6 +4,7 @@ author: Шрīла Бгакті Ракшак Шрīдгар Дев-Ґосва̄�
 first_line: харе кришна харе кришна кришна кришна харе харе
 translator: Alokananda Devi Dasi
 version: draft0
+lastmod: 2026-02-08
 ---
 
 # Харе Крішна маха̄мантра
