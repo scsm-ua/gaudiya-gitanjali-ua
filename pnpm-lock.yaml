@@ -10,7 +10,7 @@ importers:
     dependencies:
       songbook-md-json-parser:
         specifier: github:scsm-ua/songbook-md-json-parser#feature/lastmod
-        version: https://codeload.github.com/scsm-ua/songbook-md-json-parser/tar.gz/85531c8c926dc3a0948de7a7c283149e0dc92e8f
+        version: https://codeload.github.com/scsm-ua/songbook-md-json-parser/tar.gz/4ace51c1ca9183a37ed5e19f1710dca4393904c5
 
 packages:
 
@@ -34,8 +34,8 @@ packages:
   fast-uri@3.1.9:
     resolution: {integrity: sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ==}
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
   json-schema-traverse@1.0.0:
@@ -45,8 +45,8 @@ packages:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
 
-  songbook-md-json-parser@https://codeload.github.com/scsm-ua/songbook-md-json-parser/tar.gz/85531c8c926dc3a0948de7a7c283149e0dc92e8f:
-    resolution: {tarball: https://codeload.github.com/scsm-ua/songbook-md-json-parser/tar.gz/85531c8c926dc3a0948de7a7c283149e0dc92e8f}
+  songbook-md-json-parser@https://codeload.github.com/scsm-ua/songbook-md-json-parser/tar.gz/4ace51c1ca9183a37ed5e19f1710dca4393904c5:
+    resolution: {tarball: https://codeload.github.com/scsm-ua/songbook-md-json-parser/tar.gz/4ace51c1ca9183a37ed5e19f1710dca4393904c5}
     version: 1.0.0
     hasBin: true
 
@@ -69,7 +69,7 @@ snapshots:
 
   fast-uri@3.1.9: {}
 
-  js-yaml@4.3.2:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
@@ -77,8 +77,8 @@ snapshots:
 
   require-from-string@2.0.2: {}
 
-  songbook-md-json-parser@https://codeload.github.com/scsm-ua/songbook-md-json-parser/tar.gz/85531c8c926dc3a0948de7a7c283149e0dc92e8f:
+  songbook-md-json-parser@https://codeload.github.com/scsm-ua/songbook-md-json-parser/tar.gz/4ace51c1ca9183a37ed5e19f1710dca4393904c5:
     dependencies:
       ajv: 8.20.0
       ajv-formats: 2.1.1(ajv@8.20.0)
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
