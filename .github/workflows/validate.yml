@@ -11,7 +11,7 @@ on:
 
 jobs:
   validate:
-    uses: scsm-ua/songbook-md-json-parser/.github/workflows/songbook-validate.yml@feature/lastmod
+    uses: scsm-ua/songbook-md-json-parser/.github/workflows/songbook-validate.yml@v1.10.0
 
     # The inputs with their default values. Change a value to change the behaviour.
     with:
