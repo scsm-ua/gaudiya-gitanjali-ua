@@ -3,6 +3,7 @@ page: 54
 first_line: тха̄кура вайшнава-ґана корі еі ніведана
 translator: Krishna Chaitanya Das
 version: draft2
+lastmod: 2026-02-08
 ---
 
 # Тха̄кура-вайшнава-ґана

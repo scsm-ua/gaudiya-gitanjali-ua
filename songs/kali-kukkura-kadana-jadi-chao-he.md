@@ -3,6 +3,7 @@ page: 38
 first_line: калі-куккура-кадана джаді ча̄о хе
 translator: Krishna Chaitanya Das
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # Прабга̄ті Ґīті

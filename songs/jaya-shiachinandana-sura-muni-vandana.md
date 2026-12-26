@@ -3,6 +3,7 @@ page: 61
 first_line: джая шячīнандана сура-муні-вандана
 translator: Krishna Chaitanya Das
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # Шрī Шячīнандана-вандана̄

@@ -3,6 +3,7 @@ page: 74
 first_line: шрī ґуру чарана-падма, кевала-бгакаті
 translator: nazar
 version: draft1
+lastmod: 2026-02-21
 ---
 
 # Шрī Ґуру-вайшнава

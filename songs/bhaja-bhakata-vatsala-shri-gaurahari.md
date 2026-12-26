@@ -3,6 +3,7 @@ page: 58
 first_line: бгаджа бгаката-ватсала шрī-ґаурахарі
 translator: Tulasi Devi Dasi
 version: draft2
+lastmod: 2026-02-08
 ---
 
 # Шрī Бгоґ А̄раті Ґīті

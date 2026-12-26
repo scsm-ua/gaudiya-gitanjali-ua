@@ -2,6 +2,7 @@
 page: 275
 translation: 'no'
 first_line: наумі шрī-ґурупа̄да̄бджам
+lastmod: 2026-01-01
 ---
 
 # Пранаті Дашякам

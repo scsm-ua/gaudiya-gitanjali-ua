@@ -4,6 +4,7 @@ first_line: ванде вайкунтха-вритті-стхам
 author: Шрīла Бгакті Судгīр Ґосва̄мī Маха̄ра̄дж
 version: draft2
 translator: Alokananda Devi Dasi
+lastmod: 2026-03-01
 ---
 
 # Шрīла Бгакті Бімал Авадгӯт Маха̄ра̄дж

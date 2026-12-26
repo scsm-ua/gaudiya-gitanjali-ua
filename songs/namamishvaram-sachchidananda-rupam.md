@@ -4,6 +4,7 @@ translation: auto
 first_line: нама̄мīшварам саччіда̄нанда рӯпам
 version: draft-v8
 translator: nazar
+lastmod: 2026-02-21
 ---
 
 # Шрī Шрī Да̄модара̄штакам

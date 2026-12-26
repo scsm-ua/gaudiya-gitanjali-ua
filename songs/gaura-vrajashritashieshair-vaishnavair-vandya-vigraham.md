@@ -4,6 +4,7 @@ translation: auto
 first_line: ґаура-враджа̄шріта̄шєшайр вайшнавайр вандья-віґрахам
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-08
 ---
 
 # Шрīла Джаґанна̄тх Да̄с Ба̄ба̄джī Маха̄ра̄дж

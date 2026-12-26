@@ -3,6 +3,7 @@ page: 161
 first_line: а̄ма̄ра джīвана, сада̄ па̄пе рата
 translator: nazar
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # А̄ма̄ра джīвана

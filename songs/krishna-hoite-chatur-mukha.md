@@ -5,6 +5,7 @@ first_line: кришна хоіте чатур-мукха
 author: Шрīла Бгактісіддга̄нта Сарасватī Тха̄кур
 version: draft-v8
 translator: nazar
+lastmod: 2026-02-14
 ---
 
 # Шрī Ґуру-парампара̄

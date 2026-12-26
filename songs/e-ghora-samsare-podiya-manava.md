@@ -2,6 +2,7 @@
 page: 148
 translation: 'no'
 first_line: е гора самса̄ре, подія ма̄нава
+lastmod: 2026-01-01
 ---
 
 # Е гора самсаре

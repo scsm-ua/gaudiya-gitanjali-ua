@@ -4,6 +4,7 @@ translation: auto
 first_line: ванде бгактівінодам шрī-ґаура-шякті-сварӯпакам
 version: draft-v8
 translator: nazar
+lastmod: 2026-03-01
 ---
 
 # Шрīла Бгакті Вінод Тха̄кур

@@ -4,6 +4,7 @@ translation: auto
 first_line: бгаджа ре бгаджа ре а̄ма̄р мана аті манда
 version: draft-v8
 translator: nazar
+lastmod: 2026-02-14
 ---
 
 # Бгаджан-ґīті

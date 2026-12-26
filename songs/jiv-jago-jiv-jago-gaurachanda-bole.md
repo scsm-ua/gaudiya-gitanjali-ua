@@ -3,6 +3,7 @@ page: 43
 first_line: джīв джа̄ґо, джīв джа̄ґо, ґаура̄ча̄нда боле
 translator: nazar
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # Арунодоя-кīртан

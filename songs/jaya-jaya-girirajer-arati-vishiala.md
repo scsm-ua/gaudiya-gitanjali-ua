@@ -3,6 +3,7 @@ page: 32
 first_line: джая джая ґіріра̄джер а̄раті вішяла
 translator: Arjun Krishna Das
 version: draft1
+lastmod: 2026-02-08
 ---
 
 # Шрī Ґовінда Кунда
